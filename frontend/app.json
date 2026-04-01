@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "task-10-food-order-history",
+    "slug": "task-10-food-order-history",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F4F7FB"
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
